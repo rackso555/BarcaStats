@@ -263,8 +263,19 @@ MATCHES_2026_2027 = [
         "is_barca_home": True,
         "opponent": "Real Madrid",
         "venue": "Spotify Camp Nou",
-        "status": "SCHEDULED",
-        "notes": "El Clásico en Spotify Camp Nou"
+        "referee": "Juan Martínez Munuera",
+        "status": "FINISHED",
+        "barca_score": 1,
+        "opp_score": 2,
+        "notes": "Derrota 1-2 en El Clásico en el Spotify Camp Nou. Gol de Raphinha (61') para el Barça; doblete de Kylian Mbappé (41', 87') para el Real Madrid.",
+        "stats": {
+            "barca_xg": 1.47, "opp_xg": 1.55, "barca_possession": 62.0, "opp_possession": 38.0,
+            "barca_shots": 18, "opp_shots": 10, "barca_shots_on_target": 6, "opp_shots_on_target": 5,
+            "barca_corners": 6, "opp_corners": 6, "barca_fouls": 15, "opp_fouls": 11,
+            "barca_yellow_cards": 3, "opp_yellow_cards": 3, "barca_red_cards": 0, "opp_red_cards": 0,
+            "barca_offsides": 3, "opp_offsides": 3, "barca_pass_acc": 89.0, "opp_pass_acc": 84.0,
+            "barca_saves": 3, "opp_saves": 5, "barca_big_chances": 2, "opp_big_chances": 3
+        }
     },
     {
         "id": "2627_LALIGA_J11",
@@ -272,14 +283,26 @@ MATCHES_2026_2027 = [
         "competition": "LaLiga",
         "matchday": 11,
         "stage": "Jornada 11",
-        "date": "2026-11-01",
+        "date": "2026-10-31",
         "time": "18:30",
         "home_team": "FC Barcelona",
         "away_team": "Deportivo Alavés",
         "is_barca_home": True,
         "opponent": "Deportivo Alavés",
         "venue": "Spotify Camp Nou",
-        "status": "SCHEDULED"
+        "referee": "Adrián Cordero Vega",
+        "status": "FINISHED",
+        "barca_score": 6,
+        "opp_score": 1,
+        "notes": "Goleada 6-1 ante el Deportivo Alavés en el Spotify Camp Nou. Dobletes de Raphinha (8', 41') y Lamine Yamal (45+1', 64'), más tantos de Fermín López (23') y Anthony Gordon (81'); Mariano Díaz (84') descontó.",
+        "stats": {
+            "barca_xg": 3.45, "opp_xg": 0.80, "barca_possession": 77.0, "opp_possession": 23.0,
+            "barca_shots": 13, "opp_shots": 7, "barca_shots_on_target": 7, "opp_shots_on_target": 3,
+            "barca_corners": 4, "opp_corners": 3, "barca_fouls": 14, "opp_fouls": 11,
+            "barca_yellow_cards": 2, "opp_yellow_cards": 3, "barca_red_cards": 0, "opp_red_cards": 0,
+            "barca_offsides": 2, "opp_offsides": 2, "barca_pass_acc": 92.0, "opp_pass_acc": 72.0,
+            "barca_saves": 2, "opp_saves": 1, "barca_big_chances": 6, "opp_big_chances": 1
+        }
     },
     {
         "id": "2627_LALIGA_J12",
@@ -294,7 +317,19 @@ MATCHES_2026_2027 = [
         "is_barca_home": False,
         "opponent": "Atlético de Madrid",
         "venue": "Riyadh Air Metropolitano",
-        "status": "SCHEDULED"
+        "referee": "Javier Alberola Rojas",
+        "status": "FINISHED",
+        "barca_score": 2,
+        "opp_score": 1,
+        "notes": "Remontada 1-2 en el Riyadh Air Metropolitano. Doblete decisivo de Fermín López (45+3', 66') tras el gol inicial de Giuliano Simeone (10').",
+        "stats": {
+            "barca_xg": 1.66, "opp_xg": 1.38, "barca_possession": 60.0, "opp_possession": 40.0,
+            "barca_shots": 19, "opp_shots": 10, "barca_shots_on_target": 5, "opp_shots_on_target": 4,
+            "barca_corners": 2, "opp_corners": 4, "barca_fouls": 14, "opp_fouls": 14,
+            "barca_yellow_cards": 1, "opp_yellow_cards": 4, "barca_red_cards": 0, "opp_red_cards": 0,
+            "barca_offsides": 2, "opp_offsides": 3, "barca_pass_acc": 88.0, "opp_pass_acc": 80.0,
+            "barca_saves": 3, "opp_saves": 3, "barca_big_chances": 3, "opp_big_chances": 2
+        }
     },
     {
         "id": "2627_LALIGA_J13",
@@ -309,7 +344,20 @@ MATCHES_2026_2027 = [
         "is_barca_home": True,
         "opponent": "Villarreal CF",
         "venue": "Spotify Camp Nou",
-        "status": "SCHEDULED"
+        "referee": "Alejandro Hernández Hernández",
+        "status": "FINISHED",
+        "barca_score": 3,
+        "opp_score": 2,
+        "notes": "Épica remontada 3-2 tras ir 0-2 abajo al minuto 7 (Buchanan 5', Oluwaseyi 7'). Goles de Gerard Martín (57'), Fermín López (61') y autogol de Pau Navarro (67'). 30 remates del Barça.",
+        "stats": {
+            "barca_xg": 3.30, "opp_xg": 0.42, "barca_possession": 70.0, "opp_possession": 30.0,
+            "barca_shots": 30, "opp_shots": 4, "barca_shots_on_target": 9, "opp_shots_on_target": 2,
+            "barca_shots_off_target": 11, "opp_shots_off_target": 2, "barca_blocked_shots": 10, "opp_blocked_shots": 0,
+            "barca_corners": 10, "opp_corners": 0, "barca_fouls": 11, "opp_fouls": 19,
+            "barca_yellow_cards": 2, "opp_yellow_cards": 6, "barca_red_cards": 1, "opp_red_cards": 1,
+            "barca_offsides": 2, "opp_offsides": 4, "barca_pass_acc": 90.0, "opp_pass_acc": 75.0,
+            "barca_saves": 0, "opp_saves": 6, "barca_big_chances": 5, "opp_big_chances": 1
+        }
     },
     {
         "id": "2627_LALIGA_J14",
@@ -323,8 +371,20 @@ MATCHES_2026_2027 = [
         "away_team": "FC Barcelona",
         "is_barca_home": False,
         "opponent": "RC Deportivo de La Coruña",
-        "venue": "Riazor",
-        "status": "SCHEDULED"
+        "venue": "Estadio ABANCA-Riazor",
+        "referee": "Isidro Díaz de Mera Escuderos",
+        "status": "FINISHED",
+        "barca_score": 5,
+        "opp_score": 1,
+        "notes": "Contundente 1-5 en Riazor. Hat-trick de Raphinha (50', 83', 90+1') acompañado por goles de Lamine Yamal (2') y Dani Olmo (20'); Aubameyang (9') anotó para el Dépor.",
+        "stats": {
+            "barca_xg": 2.58, "opp_xg": 0.87, "barca_possession": 74.0, "opp_possession": 26.0,
+            "barca_shots": 18, "opp_shots": 5, "barca_shots_on_target": 10, "opp_shots_on_target": 4,
+            "barca_corners": 8, "opp_corners": 4, "barca_fouls": 8, "opp_fouls": 15,
+            "barca_yellow_cards": 2, "opp_yellow_cards": 1, "barca_red_cards": 0, "opp_red_cards": 0,
+            "barca_offsides": 2, "opp_offsides": 1, "barca_pass_acc": 91.0, "opp_pass_acc": 73.0,
+            "barca_saves": 3, "opp_saves": 5, "barca_big_chances": 5, "opp_big_chances": 1
+        }
     },
     {
         "id": "2627_LALIGA_J15",
@@ -332,14 +392,26 @@ MATCHES_2026_2027 = [
         "competition": "LaLiga",
         "matchday": 15,
         "stage": "Jornada 15",
-        "date": "2026-12-06",
+        "date": "2026-12-05",
         "time": "21:00",
         "home_team": "FC Barcelona",
         "away_team": "RC Celta de Vigo",
         "is_barca_home": True,
         "opponent": "RC Celta de Vigo",
         "venue": "Spotify Camp Nou",
-        "status": "SCHEDULED"
+        "referee": "José María Sánchez Martínez",
+        "status": "FINISHED",
+        "barca_score": 4,
+        "opp_score": 1,
+        "notes": "Victoria 4-1 en el Spotify Camp Nou. Doblete de Raphinha (68', 81') y goles de Gavi (42') y Anthony Gordon (57'); Williot Swedberg (89') descontó para el Celta.",
+        "stats": {
+            "barca_xg": 3.05, "opp_xg": 0.85, "barca_possession": 65.0, "opp_possession": 35.0,
+            "barca_shots": 20, "opp_shots": 6, "barca_shots_on_target": 7, "opp_shots_on_target": 3,
+            "barca_corners": 12, "opp_corners": 3, "barca_fouls": 14, "opp_fouls": 14,
+            "barca_yellow_cards": 1, "opp_yellow_cards": 5, "barca_red_cards": 0, "opp_red_cards": 0,
+            "barca_offsides": 0, "opp_offsides": 5, "barca_pass_acc": 94.0, "opp_pass_acc": 80.0,
+            "barca_saves": 2, "opp_saves": 3, "barca_big_chances": 5, "opp_big_chances": 1
+        }
     },
     {
         "id": "2627_LALIGA_J16",
@@ -347,14 +419,26 @@ MATCHES_2026_2027 = [
         "competition": "LaLiga",
         "matchday": 16,
         "stage": "Jornada 16",
-        "date": "2026-12-13",
+        "date": "2026-12-12",
         "time": "18:30",
         "home_team": "Málaga CF",
         "away_team": "FC Barcelona",
         "is_barca_home": False,
         "opponent": "Málaga CF",
         "venue": "La Rosaleda",
-        "status": "SCHEDULED"
+        "referee": "Miguel Sesma Espinosa",
+        "status": "FINISHED",
+        "barca_score": 6,
+        "opp_score": 0,
+        "notes": "Exhibición 0-6 en La Rosaleda con 80% de posesión. Dobletes de Fermín López (15', 33') y Gabriel Jesus (77', 80'), más tantos de Raphinha (45+4' pen) y Karim Adeyemi (85').",
+        "stats": {
+            "barca_xg": 4.14, "opp_xg": 1.11, "barca_possession": 80.0, "opp_possession": 20.0,
+            "barca_shots": 21, "opp_shots": 7, "barca_shots_on_target": 12, "opp_shots_on_target": 2,
+            "barca_corners": 5, "opp_corners": 2, "barca_fouls": 6, "opp_fouls": 16,
+            "barca_yellow_cards": 0, "opp_yellow_cards": 4, "barca_red_cards": 0, "opp_red_cards": 0,
+            "barca_offsides": 7, "opp_offsides": 2, "barca_pass_acc": 93.0, "opp_pass_acc": 68.0,
+            "barca_saves": 2, "opp_saves": 6, "barca_big_chances": 7, "opp_big_chances": 1
+        }
     },
     {
         "id": "2627_LALIGA_J17",
@@ -362,7 +446,7 @@ MATCHES_2026_2027 = [
         "competition": "LaLiga",
         "matchday": 17,
         "stage": "Jornada 17",
-        "date": "2026-12-20",
+        "date": "2026-12-19",
         "time": "21:00",
         "home_team": "FC Barcelona",
         "away_team": "Real Sociedad",
@@ -452,15 +536,27 @@ MATCHES_2026_2027 = [
         "season": "2026-27",
         "competition": "LaLiga",
         "matchday": 23,
-        "stage": "Jornada 23",
-        "date": "2027-02-07",
+        "stage": "Jornada 23 (Adelantada)",
+        "date": "2026-12-02",
         "time": "21:00",
         "home_team": "FC Barcelona",
         "away_team": "Atlético de Madrid",
         "is_barca_home": True,
         "opponent": "Atlético de Madrid",
         "venue": "Spotify Camp Nou",
-        "status": "SCHEDULED"
+        "referee": "José Luis Munuera Montero",
+        "status": "FINISHED",
+        "barca_score": 2,
+        "opp_score": 1,
+        "notes": "Victoria 2-1 en partido adelantado de la Jornada 23 por la Supercopa de España. Goles de Raphinha (27' pen) y Lamine Yamal (50'); Jonathan David (88') recortó para el Atlético.",
+        "stats": {
+            "barca_xg": 2.19, "opp_xg": 0.65, "barca_possession": 58.0, "opp_possession": 42.0,
+            "barca_shots": 13, "opp_shots": 9, "barca_shots_on_target": 7, "opp_shots_on_target": 5,
+            "barca_corners": 5, "opp_corners": 7, "barca_fouls": 10, "opp_fouls": 10,
+            "barca_yellow_cards": 3, "opp_yellow_cards": 1, "barca_red_cards": 0, "opp_red_cards": 0,
+            "barca_offsides": 2, "opp_offsides": 3, "barca_pass_acc": 89.0, "opp_pass_acc": 82.0,
+            "barca_saves": 4, "opp_saves": 5, "barca_big_chances": 4, "opp_big_chances": 1
+        }
     },
     {
         "id": "2627_LALIGA_J24",
@@ -785,8 +881,19 @@ MATCHES_2026_2027 = [
         "is_barca_home": True,
         "opponent": "Aston Villa",
         "venue": "Spotify Camp Nou",
-        "status": "SCHEDULED",
-        "notes": "Fase de Liga UCL - Jornada 4 vs Aston Villa en Spotify Camp Nou"
+        "referee": "Davide Massa",
+        "status": "FINISHED",
+        "barca_score": 3,
+        "opp_score": 0,
+        "notes": "Contundente 3-0 en el Spotify Camp Nou. Gol tempranero de Lamine Yamal (7') y doblete de Raphinha (52', 64'). 92% de precisión en el pase.",
+        "stats": {
+            "barca_xg": 1.97, "opp_xg": 0.71, "barca_possession": 65.0, "opp_possession": 35.0,
+            "barca_shots": 16, "opp_shots": 9, "barca_shots_on_target": 8, "opp_shots_on_target": 1,
+            "barca_corners": 4, "opp_corners": 8, "barca_fouls": 14, "opp_fouls": 9,
+            "barca_yellow_cards": 1, "opp_yellow_cards": 3, "barca_red_cards": 0, "opp_red_cards": 0,
+            "barca_offsides": 1, "opp_offsides": 3, "barca_pass_acc": 92.0, "opp_pass_acc": 81.0,
+            "barca_saves": 1, "opp_saves": 5, "barca_big_chances": 5, "opp_big_chances": 1
+        }
     },
     {
         "id": "2627_UCL_J05",
@@ -801,8 +908,19 @@ MATCHES_2026_2027 = [
         "is_barca_home": False,
         "opponent": "Sabah",
         "venue": "Bank Respublika Arena",
-        "status": "SCHEDULED",
-        "notes": "Fase de Liga UCL - Jornada 5 vs Sabah en Bakú"
+        "referee": "Nick Walsh",
+        "status": "FINISHED",
+        "barca_score": 4,
+        "opp_score": 1,
+        "notes": "Goleada 1-4 en Bakú ante el Sabah FK. Doblete de Anthony Gordon (31', 51') y tantos de Karim Adeyemi (55') y Gabriel Jesus (60'); Joy-Lance Mickels (63') descontó.",
+        "stats": {
+            "barca_xg": 4.12, "opp_xg": 1.15, "barca_possession": 72.0, "opp_possession": 28.0,
+            "barca_shots": 25, "opp_shots": 8, "barca_shots_on_target": 14, "opp_shots_on_target": 3,
+            "barca_corners": 6, "opp_corners": 4, "barca_fouls": 8, "opp_fouls": 9,
+            "barca_yellow_cards": 0, "opp_yellow_cards": 1, "barca_red_cards": 0, "opp_red_cards": 0,
+            "barca_offsides": 3, "opp_offsides": 2, "barca_pass_acc": 91.0, "opp_pass_acc": 74.0,
+            "barca_saves": 2, "opp_saves": 10, "barca_big_chances": 7, "opp_big_chances": 2
+        }
     },
     {
         "id": "2627_UCL_J06",
@@ -817,8 +935,19 @@ MATCHES_2026_2027 = [
         "is_barca_home": True,
         "opponent": "Manchester City",
         "venue": "Spotify Camp Nou",
-        "status": "SCHEDULED",
-        "notes": "Fase de Liga UCL - Jornada 6 vs Manchester City en Spotify Camp Nou"
+        "referee": "Clément Turpin",
+        "status": "FINISHED",
+        "barca_score": 2,
+        "opp_score": 1,
+        "notes": "Gran triunfo 2-1 frente al Manchester City en el Spotify Camp Nou. Goles de Fermín López (34') y Raphinha (78'); Erling Haaland (73') empató momentáneamente. 15 puntos en 6 jornadas de Champions.",
+        "stats": {
+            "barca_xg": 1.34, "opp_xg": 0.82, "barca_possession": 58.0, "opp_possession": 42.0,
+            "barca_shots": 16, "opp_shots": 8, "barca_shots_on_target": 6, "opp_shots_on_target": 6,
+            "barca_corners": 5, "opp_corners": 4, "barca_fouls": 14, "opp_fouls": 18,
+            "barca_yellow_cards": 0, "opp_yellow_cards": 2, "barca_red_cards": 0, "opp_red_cards": 0,
+            "barca_offsides": 2, "opp_offsides": 2, "barca_pass_acc": 91.0, "opp_pass_acc": 88.0,
+            "barca_saves": 4, "opp_saves": 5, "barca_big_chances": 4, "opp_big_chances": 3
+        }
     },
     {
         "id": "2627_UCL_J07",
@@ -877,14 +1006,15 @@ MATCHES_2026_2027 = [
         "competition": "Copa del Rey",
         "matchday": None,
         "stage": "Dieciseisavos",
-        "date": "2026-12-16",
+        "date": "2026-12-15",
         "time": "21:00",
-        "home_team": "Rival a Determinar",
+        "home_team": "Real Zaragoza",
         "away_team": "FC Barcelona",
         "is_barca_home": False,
-        "opponent": "Rival a Determinar",
-        "venue": "Campo Rival",
-        "status": "SCHEDULED"
+        "opponent": "Real Zaragoza",
+        "venue": "Ibercaja Estadio (La Romareda)",
+        "status": "SCHEDULED",
+        "notes": "Dieciseisavos de Final de Copa del Rey en Zaragoza"
     }
 ]
 
